@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare BYOIP (Bring Your Own IP)](https://cloudflare.com)**  
-
-  Global Anycast IP address onboarding and BGP advertisement service allowing enterprises to announce their own RPKI-signed IPv4 and IPv6 prefixes across Cloudflare's 300+ edge locations.
-
-
-
-- **[AWS BYOIP & Amazon VPC IP Address Manager (IPAM)](https://amazon.com)**  
-
-  Cloud IP address planning, hierarchical CIDR allocation, and Bring Your Own IP service enabling organizations to advertise owned IPv4/IPv6 ranges across AWS Elastic IPs and Global Accelerator.
-
-
-
-- **[Google Cloud BYOIP](https://google.com)**  
-
-  Enterprise cloud IP management service enabling customers to provision, validate via ROA, and announce their own public IPv4/IPv6 prefixes across Google's global network.
-
-
-
-- **[Microsoft Azure Custom IP Prefix (BYOIP)](https://microsoft.com)**  
-
-  Cloud IP allocation service allowing enterprises to commission and advertise contiguous customer-owned IPv4 and IPv6 prefixes across Azure regions and public load balancers.
-
-
-
-- **[Fastly Bring Your Own IP (BYOIP)](https://fastly.com)**  
-
-  Edge cloud IP management capability enabling enterprises to route and announce dedicated customer-owned IP prefixes across Fastly's global Anycast CDN and security edge.
-
-
-
-- **[Akamai Bring Your Own IP (BYOIP)](https://akamai.com)**  
-
-  Carrier-distributed edge network service supporting custom customer IP prefix announcements, BGP routing control, and DDoS scrubbing across Akamai's global edge.
-
-
-
-- **[Equinix Metal (BGP & Elastic IPAM)](https://equinix.com)**  
-
-  Bare-metal cloud infrastructure platform offering native BGP peering, BYOIP prefix announcements, global Anycast Elastic IPs, and automated VLAN/subnet provisioning.
-
-
-
-- **[Vultr (BGP & Reserved IP Management)](https://vultr.com)**  
-
-  Cloud compute platform enabling ASN holders to establish BGP sessions, announce custom IPv4/IPv6 prefixes (BYOIP), and manage floating reserved IPs globally.
-
-
-
-- **[DigitalOcean (Reserved IPs & VPC IPAM)](https://digitalocean.com)**  
-
-  Developer-centric cloud networking suite providing instant reassignable Reserved IPs, automated RFC 1918 VPC subnet allocation, and cloud firewalls.
-
-
-
-- **[Akamai Linode (BGP & IPv4/IPv6 Range Management)](https://linode.com)**  
-
-  Cloud infrastructure platform supporting BGP Anycast failover, IPv6 `/56` and `/64` prefix routing, and automated private VLAN IP management.
+| Platform | Description | Pricing | Free Tier Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare BYOIP (Bring Your Own IP)](https://cloudflare.com)** | Global Anycast IP address onboarding and BGP advertisement service allowing enterprises to announce their own RPKI-signed IPv4 and IPv6 prefixes across Cloudflare's 300+ edge locations. | Enterprise plan required (custom contract, typically starting in the thousands of $/month); BYOIP is a paid add-on. | No free tier or self-serve trial for BYOIP (Free/Pro/Business plans exclude BYOIP); Enterprise PoC available via sales. |
+| **[AWS BYOIP & Amazon VPC IP Address Manager (IPAM)](https://amazon.com)** | Cloud IP address planning, hierarchical CIDR allocation, and Bring Your Own IP service enabling organizations to advertise owned IPv4/IPv6 ranges across AWS Elastic IPs and Global Accelerator. | $0 for BYOIP management; Advanced IPAM tier is $0.00027 per active IP/hour. | Always-free IPAM Free Tier: single AWS account & region, includes BYOIP (IPv4/IPv6) management and Public IP Insights. |
+| **[Google Cloud BYOIP](https://google.com)** | Enterprise cloud IP management service enabling customers to provision, validate via ROA, and announce their own public IPv4/IPv6 prefixes across Google's global network. | $0 management/idle fee for BYOIP addresses; standard Compute/egress rates apply for attached resources. | No dedicated BYOIP free tier; new customers get $300 free trial credit (90 days) applicable to underlying VM/egress costs. |
+| **[Microsoft Azure Custom IP Prefix (BYOIP)](https://microsoft.com)** | Cloud IP allocation service allowing enterprises to commission and advertise contiguous customer-owned IPv4 and IPv6 prefixes across Azure regions and public load balancers. | $0 to provision/hold Custom IP Prefix or derived IPs; standard regional internet egress rates apply. | No BYOIP-specific free tier; Azure Free Account includes $200 credit for 30 days for underlying compute/network resources. |
+| **[Fastly Bring Your Own IP (BYOIP)](https://fastly.com)** | Edge cloud IP management capability enabling enterprises to route and announce dedicated customer-owned IP prefixes across Fastly's global Anycast CDN and security edge. | Enterprise contract + mandatory Enterprise Support package required (custom enterprise pricing). | No free tier for BYOIP/SPP; general developer free tier includes 100 GB CDN bandwidth, 1M CDN requests, and 10M Compute requests/month (shared IPs only). |
+| **[Akamai Bring Your Own IP (BYOIP)](https://akamai.com)** | Carrier-distributed edge network service supporting custom customer IP prefix announcements, BGP routing control, and DDoS scrubbing across Akamai's global edge. | Enterprise contract required (e.g., Akamai Prolexic / IP Accelerator; custom volume-based pricing). | No self-serve free tier for BYOIP; custom enterprise PoC/guided demo via sales (Akamai Cloud offers $100/60-day new-user credit for standard compute). |
+| **[Equinix Metal (BGP & Elastic IPAM)](https://equinix.com)** | Bare-metal cloud infrastructure platform offering native BGP peering, BYOIP prefix announcements, global Anycast Elastic IPs, and automated VLAN/subnet provisioning. | Service discontinued (platform wound down; no active pricing). | No active free tier or trial (platform discontinued). |
+| **[Vultr (BGP & Reserved IP Management)](https://vultr.com)** | Cloud compute platform enabling ASN holders to establish BGP sessions, announce custom IPv4/IPv6 prefixes (BYOIP), and manage floating reserved IPs globally. | $0/mo to enable BGP routing; Reserved IPs cost $3.00/mo ($0.004/hr) plus underlying compute instance costs. | No permanent free tier; new accounts may receive limited-time promotional trial credits (e.g., $100–$300 for 30 days). |
+| **[DigitalOcean (Reserved IPs & VPC IPAM)](https://digitalocean.com)** | Developer-centric cloud networking suite providing instant reassignable Reserved IPs, automated RFC 1918 VPC subnet allocation, and cloud firewalls. | $0/mo for assigned Reserved IPs, IPv6, BYOIP, and VPCs; $5.00/mo ($0.01/hr) per unassigned Reserved IPv4; VPC NAT Gateway $40/mo. | Always-free VPCs, intra-datacenter traffic, and assigned Reserved IPs/BYOIP; new users get $200 credit for 60 days. |
+| **[Akamai Linode (BGP & IPv4/IPv6 Range Management)](https://linode.com)** | Cloud infrastructure platform supporting BGP Anycast failover, IPv6 `/56` and `/64` prefix routing, and automated private VLAN IP management. | $2.00/mo per additional/reserved IPv4 address (assigned or unassigned); $0 for IPv6. | No permanent free tier for Reserved IPv4; new accounts get $100 credit for 60 days (IPv6 is always free). |
 
 
 
