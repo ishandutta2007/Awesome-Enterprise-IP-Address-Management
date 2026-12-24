@@ -5,6 +5,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-IP-Address-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-IP-Address-Management?style=flat-square&logo=github" alt="GitHub Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-IP-Address-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <img src="https://img.shields.io/badge/Focus-IPAM%20%7C%20BYOIP%20%7C%20BGP%20%7C%20DDI-0ea5e9?style=flat-square" alt="Focus"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🌐 Awesome Enterprise IP Address Management (IPAM, BYOIP, BGP & DDI)
@@ -129,3 +130,20 @@ Sorted by GitHub stars (descending):
 1. Fork this repository.
 2. Add or update an entry in the appropriate section (keeping descriptions factual and links official).
 3. Submit a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-IP-Address-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-IP-Address-Management&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Enterprise IP Address Management**! If you found this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing updates
+- 📢 **Sharing** it with your network and SRE/NOC teams
+- ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ihhandutta2007)**
