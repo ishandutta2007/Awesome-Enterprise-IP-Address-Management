@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-IP-Address-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-IP-Address-Management?style=flat-square&logo=github" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-IP-Address-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-IP-Address-Management?style=flat-square&logo=github" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-IP-Address-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <img src="https://img.shields.io/badge/Focus-IPAM%20%7C%20BYOIP%20%7C%20BGP%20%7C%20DDI-0ea5e9?style=flat-square" alt="Focus"/>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -55,72 +55,72 @@ The global **Enterprise IP Address Management (IPAM)** tools market is valued at
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Cilium LB-IPAM & BGP Control Plane (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium LB-IPAM & BGP Control Plane (`cilium/cilium`)](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   CNCF graduated eBPF networking platform featuring native LoadBalancer IPAM (`CiliumLoadBalancerIPPool`) and BGP Control Plane to advertise Kubernetes pod/service CIDRs directly to top-of-rack routers.
 
-- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Flagship open-source IP Address Management (IPAM) and Data Center Infrastructure Management (DCIM) source of truth tracking IPv4/IPv6 prefixes, VRFs, VLANs, ASNs, racks, and cables with REST/GraphQL APIs.
 
-- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   CNCF graduated, extensible DNS server written in Go, widely used as the default service discovery and DNS engine in Kubernetes and cloud-native DDI stacks.
 
-- **[Technitium DNS Server (`TechnitiumSoftware/DnsServer`)](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
+- **[Technitium DNS Server (`TechnitiumSoftware/DnsServer`)](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub_Stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
   Full-featured open-source authoritative/recursive DNS and built-in DHCP server offering an intuitive web console for unified DDI (DNS-DHCP-IPAM) administration.
 
-- **[MetalLB (`metallb/metallb`)](https://github.com/metallb/metallb)** [![GitHub stars](https://img.shields.io/github/stars/metallb/metallb?style=social&color=white)](https://github.com/metallb/metallb/stargazers)  
+- **[MetalLB (`metallb/metallb`)](https://github.com/metallb/metallb)** [![GitHub_Stars](https://img.shields.io/github/stars/metallb/metallb?style=social&color=white)](https://github.com/metallb/metallb/stargazers)  
   CNCF open-source load-balancer implementation for bare-metal Kubernetes clusters assigning external IPAM pools and announcing service IPs via BGP or Layer 2 ARP/NDP.
 
-- **[Project Calico (`projectcalico/calico`)](https://github.com/projectcalico/calico)** [![GitHub stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
+- **[Project Calico (`projectcalico/calico`)](https://github.com/projectcalico/calico)** [![GitHub_Stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
   High-performance open-source Kubernetes networking and network security solution featuring native BGP peering, IPAM block management, and eBPF/iptables dataplanes.
 
-- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
+- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   Leading open-source authoritative DNS server with REST APIs and SQL backends frequently paired with NetBox or phpIPAM to automate forward (`A`/`AAAA`) and reverse (`PTR`) DNS zones.
 
-- **[FRRouting (`FRRouting/frr`)](https://github.com/FRRouting/frr)** [![GitHub stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers)  
+- **[FRRouting (`FRRouting/frr`)](https://github.com/FRRouting/frr)** [![GitHub_Stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers)  
   Industry-standard open-source IP routing protocol suite implementing BGP-4/MP-BGP, OSPF, IS-IS, BFD, and RPKI RTR—the core engine for self-hosted BYOIP Anycast announcements.
 
-- **[GoBGP (`osrg/gobgp`)](https://github.com/osrg/gobgp)** [![GitHub stars](https://img.shields.io/github/stars/osrg/gobgp?style=social&color=white)](https://github.com/osrg/gobgp/stargazers)  
+- **[GoBGP (`osrg/gobgp`)](https://github.com/osrg/gobgp)** [![GitHub_Stars](https://img.shields.io/github/stars/osrg/gobgp?style=social&color=white)](https://github.com/osrg/gobgp/stargazers)  
   Modern, cloud-native open-source BGP implementation written in Go featuring gRPC APIs, RPKI validation, FlowSpec DDoS mitigation, and seamless Kubernetes/container networking integration.
 
-- **[Foreman (`theforeman/foreman`)](https://github.com/theforeman/foreman)** [![GitHub stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
+- **[Foreman (`theforeman/foreman`)](https://github.com/theforeman/foreman)** [![GitHub_Stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers)  
   Complete open-source lifecycle management tool for physical and virtual servers integrating automated IP address allocation, DHCP/DNS orchestration, and configuration management.
 
-- **[phpIPAM (`phpipam/phpipam`)](https://github.com/phpipam/phpipam)** [![GitHub stars](https://img.shields.io/github/stars/phpipam/phpipam?style=social&color=white)](https://github.com/phpipam/phpipam/stargazers)  
+- **[phpIPAM (`phpipam/phpipam`)](https://github.com/phpipam/phpipam)** [![GitHub_Stars](https://img.shields.io/github/stars/phpipam/phpipam?style=social&color=white)](https://github.com/phpipam/phpipam/stargazers)  
   Popular, mature open-source web IP address management application built on PHP/MySQL featuring visual subnet calculators, VRF/VLAN support, automated ping/ARP discovery scans, and PowerDNS integration.
 
-- **[Kube-OVN (`kubeovn/kube-ovn`)](https://github.com/kubeovn/kube-ovn)** [![GitHub stars](https://img.shields.io/github/stars/kubeovn/kube-ovn?style=social&color=white)](https://github.com/kubeovn/kube-ovn/stargazers)  
+- **[Kube-OVN (`kubeovn/kube-ovn`)](https://github.com/kubeovn/kube-ovn)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeovn/kube-ovn?style=social&color=white)](https://github.com/kubeovn/kube-ovn/stargazers)  
   Enterprise-grade CNCF open-source Kubernetes SDN networking system bringing subnet-level IPAM, static pod IPs, VPC isolation, and Underlay/Overlay hybrid routing to containers.
 
-- **[Nautobot (`nautobot/nautobot`)](https://github.com/nautobot/nautobot)** [![GitHub stars](https://img.shields.io/github/stars/nautobot/nautobot?style=social&color=white)](https://github.com/nautobot/nautobot/stargazers)  
+- **[Nautobot (`nautobot/nautobot`)](https://github.com/nautobot/nautobot)** [![GitHub_Stars](https://img.shields.io/github/stars/nautobot/nautobot?style=social&color=white)](https://github.com/nautobot/nautobot/stargazers)  
   Extensible open-source Network Source of Truth and Network Automation platform forked from NetBox featuring Git-backed config contexts, GraphQL, custom jobs, and dynamic IPAM plugins.
 
-- **[ISC Kea (`isc-projects/kea`)](https://github.com/isc-projects/kea)** [![GitHub stars](https://img.shields.io/github/stars/isc-projects/kea?style=social&color=white)](https://github.com/isc-projects/kea/stargazers)  
+- **[ISC Kea (`isc-projects/kea`)](https://github.com/isc-projects/kea)** [![GitHub_Stars](https://img.shields.io/github/stars/isc-projects/kea?style=social&color=white)](https://github.com/isc-projects/kea/stargazers)  
   Modern, high-performance open-source DHCPv4/DHCPv6 server engineered by Internet Systems Consortium with REST APIs, PostgreSQL/MySQL lease backends, and HA failover.
 
-- **[Routinator (`NLnetLabs/routinator`)](https://github.com/NLnetLabs/routinator)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/routinator?style=social&color=white)](https://github.com/NLnetLabs/routinator/stargazers)  
+- **[Routinator (`NLnetLabs/routinator`)](https://github.com/NLnetLabs/routinator)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/routinator?style=social&color=white)](https://github.com/NLnetLabs/routinator/stargazers)  
   Fast, memory-safe open-source RPKI Relying Party software written in Rust that validates Route Origin Authorizations (ROAs) and feeds verified prefix origins to FRR, BIRD, and Cisco/Juniper routers.
 
-- **[NIPAP (`SpriteLink/NIPAP`)](https://github.com/SpriteLink/NIPAP)** [![GitHub stars](https://img.shields.io/github/stars/SpriteLink/NIPAP?style=social&color=white)](https://github.com/SpriteLink/NIPAP/stargazers)  
+- **[NIPAP (`SpriteLink/NIPAP`)](https://github.com/SpriteLink/NIPAP)** [![GitHub_Stars](https://img.shields.io/github/stars/SpriteLink/NIPAP?style=social&color=white)](https://github.com/SpriteLink/NIPAP/stargazers)  
   Sleek, high-scale open-source IPAM built by network engineers with a PostgreSQL backend, XML-RPC API, CLI client, and web UI designed to handle hundreds of thousands of prefixes effortlessly.
 
-- **[Peering Manager (`peering-manager/peering-manager`)](https://github.com/peering-manager/peering-manager)** [![GitHub stars](https://img.shields.io/github/stars/peering-manager/peering-manager?style=social&color=white)](https://github.com/peering-manager/peering-manager/stargazers)  
+- **[Peering Manager (`peering-manager/peering-manager`)](https://github.com/peering-manager/peering-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/peering-manager/peering-manager?style=social&color=white)](https://github.com/peering-manager/peering-manager/stargazers)  
   Open-source BGP session and Internet Exchange (IXP) orchestration tool complementing NetBox to automate BGP peering configurations, prefix-lists, and IRR/RPKI filters.
 
-- **[MAAS (`canonical/maas`)](https://github.com/canonical/maas)** [![GitHub stars](https://img.shields.io/github/stars/canonical/maas?style=social&color=white)](https://github.com/canonical/maas/stargazers)  
+- **[MAAS (`canonical/maas`)](https://github.com/canonical/maas)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/maas?style=social&color=white)](https://github.com/canonical/maas/stargazers)  
   Open-source bare-metal data center provisioning platform by Canonical featuring integrated IPAM, PXE boot, automated DHCP/DNS management, and VLAN/fabric subnet tracking.
 
-- **[Whereabouts (`k8snetworkplumbingwg/whereabouts`)](https://github.com/k8snetworkplumbingwg/whereabouts)** [![GitHub stars](https://img.shields.io/github/stars/k8snetworkplumbingwg/whereabouts?style=social&color=white)](https://github.com/k8snetworkplumbingwg/whereabouts/stargazers)  
+- **[Whereabouts (`k8snetworkplumbingwg/whereabouts`)](https://github.com/k8snetworkplumbingwg/whereabouts)** [![GitHub_Stars](https://img.shields.io/github/stars/k8snetworkplumbingwg/whereabouts?style=social&color=white)](https://github.com/k8snetworkplumbingwg/whereabouts/stargazers)  
   Cluster-wide IP Address Management (IPAM) CNI plugin for Kubernetes that assigns IPv4/IPv6 addresses across nodes without requiring a DHCP server.
 
-- **[NetBox DNS (`peteeckel/netbox-plugin-dns`)](https://github.com/peteeckel/netbox-plugin-dns)** [![GitHub stars](https://img.shields.io/github/stars/peteeckel/netbox-plugin-dns?style=social&color=white)](https://github.com/peteeckel/netbox-plugin-dns/stargazers)  
+- **[NetBox DNS (`peteeckel/netbox-plugin-dns`)](https://github.com/peteeckel/netbox-plugin-dns)** [![GitHub_Stars](https://img.shields.io/github/stars/peteeckel/netbox-plugin-dns?style=social&color=white)](https://github.com/peteeckel/netbox-plugin-dns/stargazers)  
   Popular open-source NetBox plugin unifying IPAM prefix management with authoritative DNS zones and reverse `PTR` record automation.
 
-- **[Krill (`NLnetLabs/krill`)](https://github.com/NLnetLabs/krill)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/krill?style=social&color=white)](https://github.com/NLnetLabs/krill/stargazers)  
+- **[Krill (`NLnetLabs/krill`)](https://github.com/NLnetLabs/krill)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/krill?style=social&color=white)](https://github.com/NLnetLabs/krill/stargazers)  
   Open-source RPKI Certificate Authority and publication server enabling enterprises and LIRs to self-host cryptographic ROA signing for their BYOIP prefixes.
 
-- **[BIRD Internet Routing Daemon (`CZ-NIC/bird`)](https://github.com/CZ-NIC/bird)** [![GitHub stars](https://img.shields.io/github/stars/CZ-NIC/bird?style=social&color=white)](https://github.com/CZ-NIC/bird/stargazers)  
+- **[BIRD Internet Routing Daemon (`CZ-NIC/bird`)](https://github.com/CZ-NIC/bird)** [![GitHub_Stars](https://img.shields.io/github/stars/CZ-NIC/bird?style=social&color=white)](https://github.com/CZ-NIC/bird/stargazers)  
   Ultra-fast, programmable open-source BGP routing daemon developed by CZ.NIC trusted by Internet Exchange Points (IXPs) and CDN operators worldwide for BGP Anycast and route filtering.
 
 ---
